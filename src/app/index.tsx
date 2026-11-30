@@ -29,9 +29,8 @@ export default function Index() {
         </ThemedView>
       </ThemedView>
 
-      {/* Resumen del pedido (Paso 2.3) */}
       <ThemedView style={styles.resumenCard}>
-        <ThemedText type="defaultSemiBold">Resumen del Pedido</ThemedText>
+        <ThemedText type="smallBold">Resumen del Pedido</ThemedText>
         <ThemedText>Cantidad total: {cantidad}</ThemedText>
         <ThemedText>Total a pagar: $ {cantidad * 18000} COP</ThemedText>
       </ThemedView>
@@ -47,9 +46,9 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     padding: 20,
   },
-  titulo: { fontSize: 24, fontWeight: "bold", marginBottom: 20, color: "#286ff5" },
+  titulo: { fontSize: 24, fontWeight: "bold", marginBottom: 20, color: "#000000" },
   card: {
-    backgroundColor: "#fff",
+    backgroundColor: "#000000",
     padding: 20,
     borderRadius: 10,
     width: "100%",
@@ -58,8 +57,8 @@ const styles = StyleSheet.create({
     shadowOpacity: 0.1,
     elevation: 3,
   },
-  nombreProducto: { fontSize: 18, color: "#666", fontWeight: "600", marginBottom: 5 },
-  precio: { fontSize: 16, color: "#666", marginBottom: 15 },
+  nombreProducto: { fontSize: 18, color: "#ffffff", fontWeight: "600", marginBottom: 5 },
+  precio: { fontSize: 16, color: "#ffffff", marginBottom: 15 },
   controles: { flexDirection: "row", alignItems: "center", gap: 15 },
   boton: {
     backgroundColor: "#2e7d32",
@@ -75,7 +74,7 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     width: "100%",
     borderStyle: "dashed",
-    borderWidth: 1,
-    borderColor: "#2e7d32",
+    borderWidth: 3,
+    borderColor: "#eb2b2b",
   },
 });
